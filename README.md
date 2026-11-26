@@ -1,6 +1,18 @@
 # ClinicOS — Hospital & Clinic Management SaaS Platform
 
+![ClinicOS Dashboard](docs/screenshots/dashboard-main.png)
+
 **ClinicOS** is a complete, real-time, database-backed Hospital & Clinic Management System built as an npm workspaces monorepo with a **Claymorphism UI** (`apps/web`, React JSX + Vite + Tailwind CSS), an **Express ES Modules REST + Socket.IO API** (`apps/api`, Prisma ORM + PostgreSQL + Redis + BullMQ), and shared domain helpers (`packages/shared`).
+
+## 📸 Preview Screenshots
+
+| View | Screenshot |
+|------|------------|
+| **Main Dashboard (Light)** | ![Dashboard Light](docs/screenshots/dashboard-main.png) |
+| **Desktop (1440px)** | ![Desktop 1440](docs/screenshots/dashboard-desktop-1440.png) |
+| **Desktop Dark Mode** | ![Desktop Dark](docs/screenshots/dashboard-desktop-dark.png) |
+| **Tablet (768px)** | ![Tablet 768](docs/screenshots/dashboard-tablet-768.png) |
+| **Mobile (375px)** | ![Mobile 375](docs/screenshots/dashboard-mobile-375.png) |
 
 ---
 
