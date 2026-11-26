@@ -1,0 +1,17 @@
+node_modules
+.env
+.env.local
+.env.*.local
+apps/api/.env
+apps/web/.env
+.local-infra
+apps/api/.pgdata
+apps/api/.test-pgdata
+apps/api/.test-clean-pgdata
+apps/api/private_uploads
+apps/web/dist
+playwright-report
+test-results
+coverage
+logs
+*.log
