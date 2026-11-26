@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment & Secrets
+.env
+.env.local
+.env*.local
+.env*
+!.env.example
+apps/api/.env
+apps/web/.env
+
+# Build outputs
+dist/
+build/
+.vite/
+
+# Local runtime & private uploads
+apps/api/private_uploads/
+apps/api/.pgdata/
+apps/api/.test-pgdata/
+apps/api/.test-clean-pgdata/
+.local-infra/
+logs/
+*.log
+
+# Testing artifacts
+coverage/
+playwright-report/
+test-results/
+playwright/.cache/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.vercel/

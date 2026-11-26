@@ -1,0 +1,50 @@
+{
+  "name": "clinicos-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ClinicOS — Complete Real-World Hospital & Clinic Management SaaS Platform",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,teal \"npm run dev -w @clinicos/api\" \"npm run dev -w @clinicos/web\"",
+    "dev:api": "npm run dev -w @clinicos/api",
+    "dev:web": "npm run dev -w @clinicos/web",
+    "build": "npm run build -w @clinicos/web",
+    "start:prod": "node scripts/start-production.mjs",
+    "db:generate": "npm run db:generate -w @clinicos/api",
+    "db:migrate": "npm run db:migrate -w @clinicos/api",
+    "db:migrate:deploy": "npm run db:migrate:deploy -w @clinicos/api",
+    "db:seed": "npm run db:seed -w @clinicos/api",
+    "db:clean": "node apps/api/prisma/cleanDatabase.js",
+    "db:local": "node scripts/start-local-infra.mjs",
+    "lint": "eslint .",
+    "format": "prettier --write \"apps/**/*.{js,jsx,css,json}\" \"packages/**/*.js\"",
+    "format:check": "prettier --check \"apps/**/*.{js,jsx,css,json}\" \"packages/**/*.js\"",
+    "test": "npm run test -w @clinicos/shared && npm run test -w @clinicos/api && npm run test -w @clinicos/web",
+    "test:unit": "npm run test:unit -w @clinicos/shared && npm run test:unit -w @clinicos/api",
+    "test:integration": "npm run test:integration -w @clinicos/api",
+    "test:security": "npm run test:security -w @clinicos/api",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.24.0",
+    "@playwright/test": "^1.51.1",
+    "concurrently": "^9.1.2",
+    "eslint": "^9.24.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^16.0.0",
+    "prettier": "^3.5.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "prisma@6.19.3": true,
+    "@prisma/client@6.19.3": true,
+    "@prisma/engines@6.19.3": true,
+    "@embedded-postgres/windows-x64@17.12.0-beta.19": true,
+    "redis-memory-server@0.17.2": true
+  }
+}
